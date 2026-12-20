@@ -1,0 +1,1 @@
+javascript:(function(){let id='pdf-dark-overlay',el=document.getElementById(id);if(el){el.remove();return;}let d=document.createElement('div');d.id=id;d.style='position:fixed;inset:0;pointer-events:none;background:#e6e6e6;mix-blend-mode:difference;z-index:2147483647;';document.body.appendChild(d);})();

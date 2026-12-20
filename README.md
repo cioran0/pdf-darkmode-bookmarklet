@@ -5,3 +5,5 @@ Edge dark pdf bookmarklet. Changes white to e6e6e6 charcoal black without extens
 4. Save
 5. Drag the bookmarklet to visible.
 6. Click once to turn pdf text charcoal black, once to turn it off
+
+P.S. 2147483647 is signed/unsigned z-index max

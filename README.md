@@ -1,0 +1,7 @@
+Edge dark pdf bookmarklet. Changes white to e6e6e6 charcoal black without extensions.
+1. Add bookmark (to favorites bar)
+2. Name bookmarklet whatever you want I called it pdf dark mode
+3. Copy code from bookmarklet to html url part
+4. Save
+5. Drag the bookmarklet to visible.
+6. Click once to turn pdf text charcoal black, once to turn it off
